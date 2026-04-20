@@ -1,0 +1,17 @@
+{
+    "Version": "2012-10-17",
+    "Statement": [
+        {
+            "Effect": "Allow",
+            "Action": "sts:AssumeRole",
+            "Principal": {
+                "AWS": "575267657838"
+            },
+            "Condition": {
+                "StringEquals": {
+                    "sts:ExternalId": "finsight-ext-a3b7c9d2e4f6"
+                }
+            }
+        }
+    ]
+}
